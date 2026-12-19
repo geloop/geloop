@@ -1,4 +1,4 @@
-# **George Lopez**
+# **GEORGE LOPEZ**
 
 Portfolio @ [**georgelopez.co.uk**](https://georgelopez.co.uk/)
 
