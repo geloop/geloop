@@ -6,4 +6,4 @@ Portfolio @ [**georgelopez.co.uk**](https://georgelopez.co.uk/)
 
 [**Speak In Songs**](https://speakinsongs.com/) - Turn anything text into a Spotify playlist.
 
-[![Lighthouse Storm — animated ASCII art by ASCII Magic](assets/lighthouse-storm.gif)](https://www.ascii-magic.com/ascii/lighthouse-storm)
+[![Twisted Rope — monochrome halftone animation by ASCII Magic](assets/rope-divider.gif)](https://www.ascii-magic.com/ascii/rope-divider)
