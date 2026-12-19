@@ -1,28 +1,9 @@
 # **George Lopez**
 
-### _Software Engineer_
+Portfolio @ [**georgelopez.co.uk**](https://georgelopez.co.uk/)
 
-<p>
-  <a href="https://georgelopez.co.uk/"><strong>georgelopez.co.uk</strong></a>
-</p>
+[**Puzzle Bench**](https://puzzle-bench.com/) - A benchmark for LLM puzzle-solving.
 
-## Projects
+[**Speak In Songs**](https://speakinsongs.com/) - Turn anything text into a Spotify playlist.
 
-<table>
-<tr>
-    <td>
-      <a href="https://puzzle-bench.com/"><strong>Puzzle Bench</strong></a>
-    </td>
-    <td>
-      An LLM benchmark to tests LLMs against your favourite puzzles.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://speakinsongs.com/"><strong>Speak in Songs</strong></a>
-    </td>
-    <td>
-      Speak In Songs lets users convert everyday text into Spotify playlists. Each word is paired to a Spotify song allowing users to truly communicate through song.
-    </td>
-  </tr>
-</table>
+[![Lighthouse Storm — animated ASCII art by ASCII Magic](assets/lighthouse-storm.gif)](https://www.ascii-magic.com/ascii/lighthouse-storm)
